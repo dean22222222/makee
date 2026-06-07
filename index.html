@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interest Connect Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login">
+  <h2>Interest Connect</h2>
+  <input type="text" id="username" placeholder="Enter your name">
+  <input type="text" id="interest" placeholder="Your interests (comma separated)">
+  <button onclick="login()">Join</button>
+</div>
+
+<div id="app" style="display:none;">
+  <h2>Welcome, <span id="userDisplay"></span></h2>
+
+  <h3>Matches:</h3>
+  <ul id="matches"></ul>
+
+  <h3>Chat</h3>
+  <div id="chatBox"></div>
+  <input type="text" id="message" placeholder="Type a message">
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
